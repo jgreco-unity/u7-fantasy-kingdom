@@ -95,6 +95,8 @@ Material:
     - _RefractionModel: 0
     - _RenderQueueType: 1
     - _RequireSplitLighting: 0
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Smooth: 0
     - _Speed: -2.49
     - _SrcBlend: 1
@@ -137,6 +139,7 @@ Material:
     - _MovementHeightRemap: {r: 0.1, g: 1, b: 0, a: 0}
     - _SmoothMinMax: {r: 0, g: 0.2, b: 0, a: 0}
     - _SpecularColor: {r: 0.46666664, g: 0.46666664, b: 0.39999998, a: 1}
+    - _UVTileOffset: {r: 1, g: 1, b: 0, a: 0}
     - _ZMinMax: {r: -1, g: 1, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
@@ -168,4 +171,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 11
+  version: 12
